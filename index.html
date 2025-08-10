@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Pomodoro</title>
+    <link rel="stylesheet" href="output.css" />
+  </head>
+  <body
+    class="bg-[url('wallpaper.png')] bg-cover bg-center flex items-center justify-center min-h-screen"
+  >
+    <div id="app" class="bg-senary opacity-90 p-8 rounded-md shadow-2xl">
+      <div id="title" class="flex justify-center">
+        <h1
+          class="text-4xl text-white font-pixel text-center mb-4 transition-all duration-300 ease-in-out transform-gpu hover:scale-105 hover:-translate-y-0.5 hover:drop-shadow-md"
+        >
+          Pomodoro Timer
+        </h1>
+      </div>
+      <!-- timer -->
+      <div id="timer" class="text-6xl text-white font-pixel text-center mb-4">
+        25:00
+      </div>
+
+      <!-- controls -->
+      <div class="flex justify-center space-x-4 mb-8">
+        <button
+          id="start"
+          class="bg-tertiary hover:bg-secondary text-white font-pixel font-bold py-2 px-4 rounded border-b-4 cursor-pointer border-primary hover:border-tertiary"
+        >
+          Start
+        </button>
+        <button
+          id="pause"
+          class="bg-[#E0A44C] hover:bg-yellow-600 text-white font-pixel font-bold py-2 px-4 rounded border-b-4 cursor-pointer border-yellow-700 hover:border-[#E0A44C]"
+        >
+          Pause
+        </button>
+        <button
+          id="reset"
+          class="bg-[#B95C50] hover:bg-red-700 text-white font-pixel font-bold py-2 px-4 rounded border-b-4 cursor-pointer border-red-700 hover:border-[#B95C50]"
+        >
+          Reset
+        </button>
+      </div>
+
+      <!-- plant -->
+      <div
+        id="plant-container"
+        class="flex items-center justify-center w-26 h-26 mx-auto hover:scale-105 transition-all duration-300 ease-in-out"
+      >
+        <img
+          id="plant"
+          src="vaso1.png"
+          alt="Growing Plant"
+          class="max-w-full max-h-full object-contain"
+        />
+      </div>
+    </div>
+
+    <!-- break time modal -->
+    <div
+      id="break-modal"
+      class="hidden fixed inset-0 bg-[url('wallpaper.png')] bg-opacity-50 bg-cover bg-center flex items-center justify-center min-h-screen"
+    >
+      <div
+        class="bg-senary opacity-90 p-8 rounded-md shadow-2xl max-w-sm w-full mx-4 text-center"
+      >
+        <div class="mb-6">
+          <h2 class="text-3xl text-white font-pixel mb-2">Break Time!</h2>
+          <p class="text-white font-pixel text-lg">Your plant has grown!</p>
+          <p class="text-white font-pixel text-sm mt-2">
+            Time for a well-deserved break.
+          </p>
+        </div>
+
+
+        <button
+          id="close-modal"
+          class="bg-tertiary hover:bg-secondary text-white font-pixel font-bold py-3 px-6 rounded border-b-4 border-primary hover:border-tertiary cursor-pointer transition-all duration-200"
+        >
+          Start Break
+        </button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

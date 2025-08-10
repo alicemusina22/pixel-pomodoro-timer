@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2a402d; /* Dark green */
+  --color-secondary: #556b4a; /* Light green */
+  --color-tertiary: #73a04a; /* Light green */
+  --color-quaternary: #42342a; /* Dark green */
+  --color-quinary: #a1b8c0; /* Light green */
+  --color-senary: #c2d07b; /* Light green */
+}
+
+@font-face {
+  font-family: "Pixel";
+  src: url("./PixelOperatorMono.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@utility font-pixel {
+  font-family: "Pixel", monospace;
+}
