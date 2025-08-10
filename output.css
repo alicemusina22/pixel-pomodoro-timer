@@ -269,6 +269,12 @@
   .max-w-sm {
     max-width: var(--container-sm);
   }
+  .flex-grow {
+    flex-grow: 1;
+  }
+  .grow {
+    flex-grow: 1;
+  }
   .border-collapse {
     border-collapse: collapse;
   }
